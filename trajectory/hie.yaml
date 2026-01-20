@@ -1,0 +1,7 @@
+cradle:
+  cabal:
+    - path: "app/MakeTrajectoryGraph.hs"
+      component: "lpfp-trajectory:exe:lpfp-trajectory"
+
+    - path: "app/SimpleVec.hs"
+      component: "lpfp-trajectory:exe:lpfp-trajectory"
